@@ -49,7 +49,8 @@
       "qs": "~6.16.1",
       "workbox-build>glob": "^14.0.6",
       "@typescript-eslint/typescript-estree>minimatch": "^11.0.10",
-      "engine.io-client>ws": "^8.23.0"
+      "engine.io-client>ws": "^8.23.0",
+      "file-entry-cache>flat-cache": "^4.0.1"
     }
   }
 }
