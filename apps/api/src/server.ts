@@ -3,7 +3,7 @@ import type { Express } from 'express';
 import { createClock } from './lib/hlc.js';
 import { loadEnv, type Env } from './config/env.js';
 import type { Deps } from './deps.js';
-import { ensureRetentionIndex } from './domain/models/index.js';
+import { ensureIndexes, ensureRetentionIndex } from './domain/models/index.js';
 import { createApp } from './http/app.js';
 import { createLogger } from './infra/logger.js';
 import { createMetrics } from './infra/metrics.js';
@@ -39,6 +39,7 @@ export async function startServer(
   const metrics = createMetrics(env.NODE_ID, env.NODE_ENV !== 'test');
   const redis = await createRedis(env, logger);
   if (options.connectDb !== false) await connectMongo(env, logger);
+  await ensureIndexes();
   await ensureRetentionIndex(env.MESSAGE_RETENTION_DAYS);
 
   const deps: Deps = {
