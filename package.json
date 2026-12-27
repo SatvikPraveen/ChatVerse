@@ -51,7 +51,8 @@
       "@typescript-eslint/typescript-estree>minimatch": "^11.0.10",
       "engine.io-client>ws": "^8.23.0",
       "file-entry-cache>flat-cache": "^4.0.1",
-      "semver@>=6.0.0 <6.3.2": "^6.3.2"
+      "semver@>=6.0.0 <6.3.2": "^6.3.2",
+      "semver@>=7.0.0 <7.8.6": "^7.8.6"
     }
   }
 }
