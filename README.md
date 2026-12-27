@@ -163,6 +163,8 @@ If this work is useful in research, please cite it using the metadata in
 See [CONTRIBUTING.md](./CONTRIBUTING.md). Security issues: [SECURITY.md](./SECURITY.md).
 Released under the [MIT License](./LICENSE).
 
+If this was useful, a star helps others find it.
+
 <div align="center">
 <sub>Built and maintained by <a href="https://github.com/SatvikPraveen">Satvik Praveen</a>.</sub>
 </div>
